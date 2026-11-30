@@ -10,9 +10,9 @@
     },
     "6": {
       "branch": "6.x",
-      "commit": "d8ed860abea38827e673ea03625fb268cb6b498c",
-      "pages": 614,
-      "content_hash": "373a170ceb9a6b61c3e2b17c470d1fb14f3a71fd52139531ee6397063ae25c6d",
+      "commit": "f660a184e019f90bc8356dd7e8a40bbb2e0baf39",
+      "pages": 616,
+      "content_hash": "138bbef55c00cb3863fa1a732b8e2fd6fcf6b30ccea4275d4c35a6aaeeac4f2e",
       "license_hash": "89a9a0d25c9aa3eca3e3ec07fa8b4c465b4dbb197feb72d2f30a67036d41d93a"
     }
   }
