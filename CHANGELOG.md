@@ -2,6 +2,15 @@
 
 All notable changes to `statamic-boost` will be documented in this file.
 
+## v1.8.4 - 2026-12-14
+
+Refresh the bundled Statamic documentation from pinned upstream snapshots.
+
+- Statamic 5: 583 pages from [c3b2919e8ba6](https://github.com/statamic/docs/commit/c3b2919e8ba6d48e2792c8b2276cc4e42fe78af6).
+- Statamic 6: 616 pages from [58ad1a408845](https://github.com/statamic/docs/commit/58ad1a4088455cffd68f4f024ea67b5c2d841cb8).
+
+Documentation remains available offline through the existing search tool. No new Statamic major is enabled by this release.
+
 ## v1.8.3 - 2026-11-30
 
 Refresh the bundled Statamic documentation from pinned upstream snapshots.
